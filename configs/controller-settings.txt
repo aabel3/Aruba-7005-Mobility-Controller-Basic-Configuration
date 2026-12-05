@@ -1,0 +1,32 @@
+# Aruba 7005 Mobility Controller - settings reference
+# Secrets are placeholders. Replace CHANGE_ME_* with your own values.
+
+## Hardware and cabling
+Model                         : Aruba 7005 (ArubaOS 8.3.0.9 shown)
+Power                         : PoE from a switch into port 0 (PoE powered-device port)
+Data link                     : PC NIC to controller port 1
+Console link                  : PC to console port (PuTTY, serial; 9600 8N1, no flow control)
+
+## Setup dialog (standalone, full manual setup)
+System name                   : CHANGE_ME_SYSTEM_NAME
+Switch role                   : standalone
+Controller VLAN ID            : 1
+Controller VLAN port          : GE 0/0/0
+VLAN port mode                : access
+VLAN interface IP address     : 172.16.0.1
+VLAN interface subnet mask    : 255.255.255.0
+Default gateway               : none
+IPv6 on VLAN                  : no
+Country code                  : CA
+IANA time zone                : America/Los_Angeles
+Admin password                : CHANGE_ME_STRONG_PASSWORD
+
+## Management PC
+IPv4 / mask                   : 172.16.0.6 / 255.255.255.0 (any free address in 172.16.0.0/24)
+Controller web GUI            : https://172.16.0.1:4343
+
+## Commands used to verify
+show ip interface brief
+show controller-ip
+show clock
+show vlan
