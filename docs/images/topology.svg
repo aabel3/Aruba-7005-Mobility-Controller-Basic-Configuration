@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">
+  <rect width="1000" height="440" fill="#ffffff"/>
+<text x="42" y="40" font-size="15" font-weight="700" fill="#1b1f24">Controller VLAN 1 · 172.16.0.0/24 · standalone Aruba 7005</text>
+<line x1="300" y1="170" x2="410" y2="170" stroke="#1b1f24" stroke-width="3"/>
+<line x1="590" y1="190" x2="700" y2="190" stroke="#1b1f24" stroke-width="3"/>
+<path d="M 500 250 L 500 330 L 820 330 L 820 250" fill="none" stroke="#e65100" stroke-width="3" stroke-dasharray="9 6"/>
+<rect x="60" y="100" width="240" height="140" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.8"/>
+  <text x="180.0" y="130" text-anchor="middle" font-size="15" font-weight="700" fill="#1b1f24">Aruba 2530 switch</text>
+  <text x="180.0" y="160" text-anchor="middle" font-size="12.5" fill="#374151">PoE source (PSE)</text>
+  <text x="180.0" y="180" text-anchor="middle" font-size="12.5" fill="#374151">powers the controller</text>
+  <text x="180.0" y="200" text-anchor="middle" font-size="12.5" fill="#374151">through one cable</text>
+<rect x="410" y="100" width="180" height="150" rx="10" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.8"/>
+  <text x="500.0" y="130" text-anchor="middle" font-size="15" font-weight="700" fill="#1b1f24">Aruba 7005</text>
+  <text x="500.0" y="162" text-anchor="middle" font-size="12.5" fill="#374151">Mobility Controller</text>
+  <text x="500.0" y="182" text-anchor="middle" font-size="12.5" fill="#374151">VLAN 1: 172.16.0.1/24</text>
+  <text x="500.0" y="202" text-anchor="middle" font-size="12.5" fill="#374151">standalone, ArubaOS 8.x</text>
+<rect x="700" y="100" width="240" height="150" rx="10" fill="#eceff1" stroke="#455a64" stroke-width="1.8"/>
+  <text x="820.0" y="130" text-anchor="middle" font-size="15" font-weight="700" fill="#1b1f24">PC</text>
+  <text x="820.0" y="162" text-anchor="middle" font-size="12" fill="#374151">NIC: 172.16.0.6/24</text>
+  <text x="820.0" y="182" text-anchor="middle" font-size="12" fill="#374151">browser: https://172.16.0.1:4343</text>
+  <text x="820.0" y="202" text-anchor="middle" font-size="12" fill="#374151">PuTTY on the console port</text>
+<text x="355" y="156" text-anchor="middle" font-size="12.5" fill="#1b1f24">PoE</text>
+<text x="355" y="188" text-anchor="middle" font-size="12.5" fill="#4b5563">port 0</text>
+<text x="645" y="176" text-anchor="middle" font-size="12.5" fill="#1b1f24">data</text>
+<text x="645" y="208" text-anchor="middle" font-size="12.5" fill="#4b5563">port 1</text>
+<text x="660" y="352" text-anchor="middle" font-size="12.5" fill="#e65100">console cable (CLI)</text>
+<line x1="640" y1="400" x2="690" y2="400" stroke="#1b1f24" stroke-width="3"/><text x="698" y="404" font-size="12.5" fill="#374151">Ethernet</text>
+<line x1="780" y1="400" x2="830" y2="400" stroke="#e65100" stroke-width="3" stroke-dasharray="9 6"/><text x="838" y="404" font-size="12.5" fill="#374151">console</text>
+</svg>
